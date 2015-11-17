@@ -4,16 +4,7 @@
 
 ### User notifications
 
-Most stuff we should notify the user are not implemented due to the Vim/Syntastic
-nature that checkers are external tools. Vim-hdl running inside Vim's Python shell
-is under development to address this.
-
-### Cache consistency
-
-Some cached info are not invalidated when adding/removing source files or
-adding/remove design units for a source (namely in Library class). This was
-intentional to make building and searching faster but hampers setting things up
-until a working point.
+Most stuff we should notify the user are not implemented because vim-hdl started as an external tool. Vim-hdl running inside Vim's Python shell is under development to address this.
 
 ### Built-in libraries
 
